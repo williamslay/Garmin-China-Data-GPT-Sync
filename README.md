@@ -12,6 +12,10 @@ Garmin China Sync 为 Garmin 中国区 Personal API 提供只读 MCP 工具。**
 
 桌面版 SQLite 插件保留在 `codex/desktop-edition` 分支。
 
+### 手把手安装与使用
+
+想按步骤完成创建 Key、部署 Cloudflare Worker、连接 ChatGPT 和首次授权，可先看[仓库内安装使用说明](docs/INSTALLATION_GUIDE.md)。[Linux.do 原帖](https://linux.do/t/topic/3080571)附有操作截图，可配合参考。
+
 ### 从 GitHub 仓库市场安装指导插件
 
 此市场插件提供部署与数据解读技能。由于每个人部署出的 Worker URL 都不同，安装市场插件后还要单独添加自己的远程 MCP 连接。
@@ -42,6 +46,10 @@ Tools read daily summaries, sleep, HRV, Body Battery, activity lists, and indivi
 
 The SQLite Desktop Edition remains on the `codex/desktop-edition` branch.
 
+### Step-by-step setup guide
+
+For the full path from creating a Garmin Key through deploying the Worker, connecting ChatGPT, and authorizing the first request, see the [installation guide](docs/INSTALLATION_GUIDE.md). The [Linux.do tutorial](https://linux.do/t/topic/3080571) includes screenshots.
+
 ### Install the GitHub marketplace guide plugin
 
 The marketplace plugin provides setup and data-interpretation skills. Since each user deploys a different Worker URL, you must add your own remote MCP connection separately after installing the plugin.
@@ -67,3 +75,4 @@ See [cloud/README.md](cloud/README.md), the [privacy notice](cloud/PRIVACY.md), 
 ## 友链 / Links
 
 [Linux.do](https://linux.do/)
+
